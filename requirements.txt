@@ -1,0 +1,9 @@
+playwright==1.40.0
+Pillow==10.0.1
+moviepy==1.0.3
+requests==2.31.0
+python-dotenv==1.0.0
+click==8.1.7
+opencv-python==4.8.1.78
+numpy==1.24.3
+keyring==24.2.0

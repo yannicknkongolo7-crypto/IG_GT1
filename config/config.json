@@ -1,0 +1,33 @@
+{
+  "scraper": {
+    "headless": true,
+    "window_size": [1080, 1920],
+    "wait_time": 2.0,
+    "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 14_7_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.1.2 Mobile/15E148 Safari/604.1"
+  },
+  "image_processing": {
+    "processing_type": "blur_bg",
+    "enhance_images": true,
+    "target_resolution": [1080, 1920]
+  },
+  "video": {
+    "resolution": [1080, 1920],
+    "fps": 30,
+    "output_dir": "videos",
+    "default_duration": 3.0,
+    "transition_duration": 0.5,
+    "effects": ["zoom", "fade", "pan", "pulse"],
+    "transitions": ["crossfade", "slide", "zoom", "wipe"],
+    "background_music": null
+  },
+  "output": {
+    "save_screenshots": true,
+    "save_metadata": true,
+    "cleanup_temp": false
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": "logs/agent.log"
+  }
+}

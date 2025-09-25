@@ -1,0 +1,11 @@
+# Example usernames file for batch processing
+# One username per line, lines starting with # are comments
+
+# Popular accounts you might want to process
+instagram
+natgeo
+nasa
+
+# Add your own usernames here
+# yourfriend
+# yourbrand

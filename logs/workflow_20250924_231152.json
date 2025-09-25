@@ -1,0 +1,16 @@
+{
+  "username": "public",
+  "timestamp": "2025-09-24T23:11:06.924430",
+  "success": true,
+  "screenshots": {
+    "profile": [
+      "screenshots/public_profile.png"
+    ],
+    "posts": []
+  },
+  "processed_images": [
+    "screenshots/processed/public_profile_enhanced_blurred_bg.png"
+  ],
+  "video_path": "videos/public_tiktok_20250924_231106.mp4",
+  "error": null
+}

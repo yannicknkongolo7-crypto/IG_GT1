@@ -1,0 +1,16 @@
+{
+  "username": "shderrom",
+  "timestamp": "2025-09-24T23:10:15.554248",
+  "success": true,
+  "screenshots": {
+    "profile": [
+      "screenshots/shderrom_profile.png"
+    ],
+    "posts": []
+  },
+  "processed_images": [
+    "screenshots/processed/shderrom_profile_enhanced_blurred_bg.png"
+  ],
+  "video_path": "videos/shderrom_tiktok_20250924_231015.mp4",
+  "error": null
+}

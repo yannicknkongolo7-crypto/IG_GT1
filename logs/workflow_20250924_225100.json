@@ -1,0 +1,16 @@
+{
+  "username": "yannick.nk",
+  "timestamp": "2025-09-24T22:49:50.456528",
+  "success": true,
+  "screenshots": {
+    "profile": [
+      "screenshots/yannick.nk_profile.png"
+    ],
+    "posts": []
+  },
+  "processed_images": [
+    "screenshots/processed/yannick.nk_profile_enhanced_blurred_bg.png"
+  ],
+  "video_path": "videos/yannick.nk_tiktok_20250924_224950.mp4",
+  "error": null
+}

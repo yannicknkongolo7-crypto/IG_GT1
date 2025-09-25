@@ -1,0 +1,16 @@
+{
+  "username": "complex",
+  "timestamp": "2025-09-24T23:09:18.545737",
+  "success": true,
+  "screenshots": {
+    "profile": [
+      "screenshots/complex_profile.png"
+    ],
+    "posts": []
+  },
+  "processed_images": [
+    "screenshots/processed/complex_profile_enhanced_blurred_bg.png"
+  ],
+  "video_path": "videos/complex_tiktok_20250924_230918.mp4",
+  "error": null
+}
